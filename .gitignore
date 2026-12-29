@@ -1,0 +1,43 @@
+# Local credentials (keep the example configuration in Git).
+/ConnectionStrings.local.config
+.env
+.env.*
+!.env.example
+
+# Visual Studio and local build/cache output.
+.vs/
+obj/
+packages/
+node_modules/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.pdb
+*.dll.refresh
+*.log
+
+# This Web Site uses the existing Bin DLLs at runtime; do not ignore Bin/.
+
+# Database files and user data stay on the local machine.
+*.mdf
+*.ldf
+*.ndf
+*.bak
+/db/*
+!/db/.gitkeep
+/Content/*
+!/Content/.gitkeep
+/encrypt/*
+!/encrypt/.gitkeep
+/Decrypt/*
+!/Decrypt/.gitkeep
+
+# Disabled legacy pages and OS/editor temporary files.
+*.exclude
+*.tmp
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
